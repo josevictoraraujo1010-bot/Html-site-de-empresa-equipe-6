@@ -105,3 +105,17 @@ padding: 25px 15px;
     margin: 5px 0 0;
     }
 }
+.cabecalho {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.cabecalho img {
+    width: 40px !important;
+    height: 40px !important;
+    max-width: 40px;
+    object-fit: contain;
+    flex: 0 0 40px;
+    }
