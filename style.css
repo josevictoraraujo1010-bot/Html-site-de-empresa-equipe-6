@@ -1,11 +1,6 @@
+
 body {
-    background: repeating-linear-gradient(
-        to right,
-        #e07a9a,
-        #e07a9a 25px,
-        #c95b7d 25px,
-        #c95b7d 50px
-    );
+    background: repeating-linear-gradient(to right, #e07a9a, #e07a9a 25px, #c95b7d 25px, #c95b7d 50px);
     color: white;
     font-family: Arial, sans-serif;
     margin: 0;
@@ -47,33 +42,32 @@ h2 {
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.12);
 }
 
-{
-    text-align: center;
-    padding: 25px 15px;
-}
-}
-{
+/* CABEÇALHO */
+.cabecalho {
     display: flex;
+    flex-direction: row;
     align-items: center;
     justify-content: center;
     gap: 10px;
-    margin-bottom: 20px;
+    padding: 25px 15px;
+    margin: 20px auto;
 }
 
- {
+.cabecalho .logo {
     width: 45px;
     height: 45px;
+    max-width: 45px;
     object-fit: contain;
-    border-radius: 8px;
+    display: block;
 }
 
-.cabecalho h1 {
+.cabecalho .texto-cabecalho h1 {
     margin: 0;
-    font-size: 32px;
+    font-size: 28px;
 }
 
-.cabecalho p {
-    margin: 5px 0 0;
+.cabecalho .texto-cabecalho p {
+    margin: 3px 0 0;
 }
 
 /* GALERIA */
@@ -113,29 +107,4 @@ h2 {
     .cabecalho h1 {
         font-size: 24px;
     }
-}
-.cabecalho {
-    display: flex !important;
-    flex-direction: row;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    margin: 20px auto;
-}
-
-.cabecalho .logo {
-    width: 45px !important;
-    height: 45px !important;
-    max-width: 45px !important;
-    object-fit: contain;
-    display: block;
-}
-
-.cabecalho .texto-cabecalho h1 {
-    margin: 0;
-    font-size: 28px;
-}
-
-.cabecalho .texto-cabecalho p {
-    margin: 3px 0 0;
 }
