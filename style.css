@@ -90,10 +90,10 @@ padding: 25px 15px;
 }
 
 .cabecalho img {
-    width: 45px;
-    height: 45px;
+    width: 20px;
+    height: 20px;
     object-fit: contain;
-    border-radius: 8px;
+    border-radius: 4px;
 }
 
 .cabecalho h1 {
@@ -111,11 +111,3 @@ padding: 25px 15px;
     justify-content: center;
     gap: 10px;
 }
-
-.cabecalho img {
-    width: 40px !important;
-    height: 40px !important;
-    max-width: 40px;
-    object-fit: contain;
-    flex: 0 0 40px;
-    }
