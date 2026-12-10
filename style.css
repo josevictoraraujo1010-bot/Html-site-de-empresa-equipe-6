@@ -145,3 +145,11 @@ h2 {
 .voltar-inicio:hover {
     background-color: #880e4f;
 }
+#telefone a {
+    color: white;
+    text-decoration: none;
+}
+
+#telefone a:hover {
+    color: #880e4f;
+    }
