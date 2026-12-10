@@ -116,3 +116,18 @@ h2 {
         font-size: 24px;
     }
 }
+.item-cardapio h3 {
+    margin: 10px 0 5px;
+    font-size: 18px;
+}
+
+.item-cardapio p {
+    font-size: 14px;
+    margin: 5px 0;
+    line-height: 1.4;
+}
+
+.preco {
+    font-weight: bold;
+    margin-top: 8px;
+}
